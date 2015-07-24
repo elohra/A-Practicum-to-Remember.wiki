@@ -13,4 +13,4 @@ Overall, both the team and the company benefited on the said project. On the sid
 
 
 Reference:
-Case Study Guide: http://writtent.com/blog/how-to-write-a-case-study-interview-questions-and-tips/
+Case Study Guide - http://writtent.com/blog/how-to-write-a-case-study-interview-questions-and-tips/
